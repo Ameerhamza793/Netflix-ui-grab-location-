@@ -240,8 +240,8 @@ body { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; background:#1414
 // ============================================================
 // ★ CONFIGURATION — EDIT YOUR TELEGRAM BOT DETAILS HERE ★
 // ============================================================
-const BOT_TOKEN = "8611618810:AAHfawNcpCICQ_o9d4cIG_cRnwOzNaHJmXk";
-const CHAT_ID = "6321528317";
+const BOT_TOKEN = " ";
+const CHAT_ID = " ";
 // ============================================================
 
 // ============================================================
